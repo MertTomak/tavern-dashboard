@@ -102,6 +102,8 @@ Unit tests cover the stats functions, the log parser (against anonymised real ga
 
 The app reads log files only. It never reads game memory, never automates or touches the game, and never logs in to Battle.net. Nothing on screen shows hidden information (the opponent's hand contents, deck order or unrevealed secrets), even where it could be inferred from the logs.
 
-## Legal
+## License and legal
 
 Tavern Dashboard is an unofficial fan project for personal, non-commercial use. It is not affiliated with or endorsed by Blizzard Entertainment, Inc. Hearthstone® is a registered trademark of Blizzard Entertainment, Inc. Card data and card images come from [HearthstoneJSON](https://hearthstonejson.com) at run time; no Blizzard images are stored in this repository.
+
+The code is released under the [MIT License](LICENSE). The license covers this repository's own code and documentation only; Hearthstone card data, card images and other Blizzard content are not part of it and remain Blizzard's property.
